@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Senior Mobility Assistance Program</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      background: #f4f6f8;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: #2c7be5;
+
+      color: white;
+
+      padding: 20px;
+
+      text-align: center;
+
+    }
+
+    section {
+
+      padding: 40px 20px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+    }
+
+    .cta {
+
+      background: #e9f2ff;
+
+      padding: 20px;
+
+      border-radius: 8px;
+
+      text-align: center;
+
+    }
+
+    button {
+
+      background: #2c7be5;
+
+      color: white;
+
+      border: none;
+
+      padding: 15px 25px;
+
+      font-size: 16px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: #1a5dc9;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      font-size: 14px;
+
+      color: #777;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>Senior Mobility Assistance Program</h1>
+
+  <p>Helping seniors stay independent through transportation support</p>
+
+</header>
+
+<section>
+
+  <h2>About the Program</h2>
+
+  <p>
+
+    Our program connects seniors aged 60+ with donated vehicles and transportation assistance.
+
+    Availability depends on donations, funding, and local partnerships.
+
+  </p>
+
+</section>
+
+<section>
+
+  <h2>Who Qualifies?</h2>
+
+  <ul>
+
+    <li>Age 60 or older</li>
+
+    <li>Demonstrated transportation need</li>
+
+    <li>Valid driver’s license (for vehicle recipients)</li>
+
+    <li>Meets local program guidelines</li>
+
+  </ul>
+
+</section>
+
+<section class="cta">
+
+  <h2>Apply for Assistance</h2>
+
+  <p>Submit your information and we’ll contact you if you qualify.</p>
+
+  <button onclick="alert('Application form coming soon')">Apply Now</button>
+
+</section>
+
+<section>
+
+  <h2>Important Notice</h2>
+
+  <p>
+
+    This program does not guarantee a free vehicle. Assistance depends on available resources,
+
+    donations, and eligibility verification.
+
+  </p>
+
+</section>
+
+<footer>
+
+  <p>© 2026 Senior Mobility Assistance Program</p>
+
+</footer>
+
+</body>
+
+</html>
